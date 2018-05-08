@@ -1,3 +1,4 @@
+* [Home](https://github.com/NicholsKyle/ECE387_Facial_Recognition/wiki)
 * [Prerequisites](https://github.com/NicholsKyle/ECE387_Facial_Recognition/wiki/Prerequisites)
 * [The Design](https://github.com/NicholsKyle/ECE387_Facial_Recognition/wiki/The-Design)
 * [Added Value](https://github.com/NicholsKyle/ECE387_Facial_Recognition/wiki/Added-Value)
