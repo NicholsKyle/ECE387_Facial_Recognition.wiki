@@ -6,6 +6,8 @@
    * [Facial Recognition](https://github.com/NicholsKyle/ECE387_Facial_Recognition/wiki/The-Design#facial-recognition)
 * [Added Value](https://github.com/NicholsKyle/ECE387_Facial_Recognition/wiki/Added-Value)
 * [Road Blocks](https://github.com/NicholsKyle/ECE387_Facial_Recognition/wiki/Road-Blocks)
+   * [Web Scraping](https://github.com/NicholsKyle/ECE387_Facial_Recognition/wiki/Road-Blocks#web-scraping)
+   * [Facial Recognition](https://github.com/NicholsKyle/ECE387_Facial_Recognition/wiki/Road-Blocks#facial-recognition)
 * [Final Product](https://github.com/NicholsKyle/ECE387_Facial_Recognition/wiki/Final-Product)
 * [Know Issues and Notes](https://github.com/NicholsKyle/ECE387_Facial_Recognition/wiki/Know-Issues-and-Notes)
 * [References](https://github.com/NicholsKyle/ECE387_Facial_Recognition/wiki/References)
