@@ -1,5 +1,5 @@
 ### Schematic 
-<img align="right" src="https://github.com/NicholsKyle/ECE387_Facial_Recognition/blob/master/Media/schematic.png" width="350" height="300" />  
+<img align="right" src="https://github.com/NicholsKyle/ECE387_Facial_Recognition/blob/master/Media/schematic.png" width="370" height="320" />  
 
 1. Plug in the webcam. The webcam plugs directly into the HDMI OUT port on the PYNQ board.    
 
