@@ -1,1 +1,6 @@
-add
+* [ageitgey/face_recognition](https://github.com/ageitgey/face_recognition)
+* [Getting started with PYNQ](http://pynq.readthedocs.io/en/v2.0/getting_started.html)
+* [Web scraping](http://mycodingzone.net/videos/hindi/web-scraping-hindi-6)
+* [Beautiful Soup](https://www.crummy.com/software/BeautifulSoup/bs4/doc/)
+* [Saving files to an alternate directory](https://stackoverflow.com/questions/20338452/saving-files-downloaded-from-urlretrieve-to-another-folder-other)
+* [Crontab](http://www.adminschoice.com/crontab-quick-reference)
