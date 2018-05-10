@@ -12,7 +12,7 @@ As of right now, this system can only positively identify four people as there a
 
 ---
 
-<img align="right" src="https://github.com/NicholsKyle/ECE387_Facial_Recognition/blob/master/Media/Classroom.jpg" width="200" height="210" />  
+<img align="right" src="https://github.com/NicholsKyle/ECE387_Facial_Recognition/blob/master/Media/Classroom.jpg" width="200" height="230" />  
 
 2. College classrooms 
    * This application could be used to take attendance using a classes roster as a database.
