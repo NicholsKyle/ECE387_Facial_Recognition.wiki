@@ -2,7 +2,7 @@ As of right now, this system can only positively identify four people as there a
 
 ---
 
-<img align="right" src="https://github.com/NicholsKyle/ECE387_Facial_Recognition/blob/master/Media/schematic.png" width="370" height="320" />  
+<img align="right" src="https://github.com/NicholsKyle/ECE387_Facial_Recognition/blob/master/Media/Security.jpg" width="370" height="320" />  
 
 1. A security system using [mugshots.com's](https://mugshots.com/US-Counties/) website
    * mugshots.com is a 3rd party company that compiles a database of mugshots and arrest records. The information is obtained legally through various government and state agencies that posts information in the public domain.
