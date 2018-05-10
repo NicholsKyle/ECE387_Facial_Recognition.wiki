@@ -20,6 +20,8 @@ As of right now, this system can only positively identify four people as there a
 
 ---
 
+<img align="right" src="https://github.com/NicholsKyle/ECE387_Facial_Recognition/blob/master/Media/Smart_Home.png" width="350" height="300" />
+
 3. Smart home
    * This system could recognize people as they entered their home and welcome them. Another feature could be that if the system doesn't detect any people in a room/ area for a given period of time, the lights are automatically turned off.
    * Different presets could also be saved for every member of a family. Things like room temperature or favorite lighting colors. These preset would be automatically selected by the system when that family members face is detected. 
