@@ -1,6 +1,7 @@
 ### Schematic 
 <img align="right" src="https://github.com/NicholsKyle/ECE387_Facial_Recognition/blob/master/Media/schematic.png" width="370" height="320" />  
 
+The web scraping code will work with steps 3 and 4. For facial recognition to work, all steps are needed. 
 1. Plug in the [webcam](https://github.com/NicholsKyle/ECE387_Facial_Recognition/wiki/Prerequisites#2-webcam). The webcam plugs directly into the HDMI OUT port on the PYNQ board.    
 
 2. Plug in the [monitor](https://github.com/NicholsKyle/ECE387_Facial_Recognition/wiki/Prerequisites#3-computer-monitor). The monitor gets plugged into the USB HOST port using the HDMI to VGA adapter.
