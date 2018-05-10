@@ -10,5 +10,6 @@
    * [Facial Recognition](https://github.com/NicholsKyle/ECE387_Facial_Recognition/wiki/Road-Blocks#facial-recognition)
 * [Final Product](https://github.com/NicholsKyle/ECE387_Facial_Recognition/wiki/Final-Product)
 * [Know Issues and Notes](https://github.com/NicholsKyle/ECE387_Facial_Recognition/wiki/Know-Issues-and-Notes)
+* [Other Applications](https://github.com/NicholsKyle/ECE387_Facial_Recognition/wiki/Other-Applications)
 * [References](https://github.com/NicholsKyle/ECE387_Facial_Recognition/wiki/References)
 
