@@ -16,7 +16,7 @@ As of right now, this system can only positively identify four people as there a
 
 2. College classrooms 
    * This application could be used to take attendance using a classes roster as a database.
-   * Again using a classes roster, this system could help professors with a large class identify people who are not suppose to be in the room when an exam is being given. 
+   * Cheating is always a concern for professors who teach large lectures. Espically when it comes around to exam time. It maybe hard for the professor to recall everyone who is or isn't in their call. This system could help, again by using a class roster, the system could identify students who do not belong in an exam room. 
 
 ---
 
