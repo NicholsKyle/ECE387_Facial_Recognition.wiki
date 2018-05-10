@@ -12,6 +12,8 @@ As of right now, this system can only positively identify four people as there a
 
 ---
 
+<img align="right" src="https://github.com/NicholsKyle/ECE387_Facial_Recognition/blob/master/Media/Classroom.jpg" width="350" height="300" />  
+
 2. College classrooms 
    * This application could be used to take attendance using a classes roster as a database.
    * Again using a classes roster, this system could help professors with a large class identify people who are not suppose to be in the room when an exam is being given. 
