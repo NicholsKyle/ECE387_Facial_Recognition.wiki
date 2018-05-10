@@ -1,4 +1,4 @@
-Links are to where you can buy/ download each item.   
+Links are to where you can buy each item.   
 **DISCLAIMER:** linked sites may not have the cheapest prices on the market.
 
 ### 1. [PYNQ-Z1 Board](https://store.digilentinc.com/pynq-z1-python-productivity-for-zynq/)
