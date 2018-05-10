@@ -1,14 +1,22 @@
 As of right now, this system can only positively identify four people as there are only four members within the private Facebook group that is being scrapped for pictures and names. However, this can be improved if the system has bigger database of save pictures to pull from. Some examples could include:  
 
 ---
+
 1. A security system using [mugshots.com's](https://mugshots.com/US-Counties/) website
    * mugshots.com is a 3rd party company that compiles a database of mugshots and arrest records. The information is obtained legally through various government and state agencies that posts information in the public domain.
       * **DISCLAIMER** from mugshots.com, "the information provided may be subject to errors or omissions."
-   * mugshots.com database conveniently sorts mugshots by State and County. EX) Let's say person lives in [ROANE COUNTY, TN](https://mugshots.com/US-Counties/Tennessee/Roane-County-TN/) and this person1 wants to implement the facial recognition system as a security system for their home. The mugshots.com database of pictures and associated names could be scrapped and yielding a database of people who have mugshots in person1s County. If the facial recognition system identifies any of these people on person1s security cameras, the system could save the time in which that person was seen.
+   * mugshots.com's database conveniently sorts mugshots by State and County. EX) Let's say person lives in [ROANE COUNTY, TN](https://mugshots.com/US-Counties/Tennessee/Roane-County-TN/) and person1 wants to implement the facial recognition system as a security system for their home. The mugshots.com database of pictures and associated names could be scrapped and yielding a database of people who have mugshots in person1s County. If the facial recognition system identifies any of these people on person1s security cameras, the system could save the time in which that person was seen.
    * This could also be implemented on a larger scale. EX) At an airport using the FBIs most wanted list or know  terrorists databases.
 
 ---
 
-   *
+2. College classrooms 
+   * This application could be used to take attendance using a classes roster as a database.
+   * Again using a classes roster, this system could help professors with a large class identify people who are not suppose to be in the room when an exam is being given. 
 
 ---
+
+3. Smart home
+   * This system could recognize people as they entered their home and welcome them. Another feature could be that if the system doesn't detect any people in a room/ area for a given period of time, the lights are automatically turned off.
+
+
