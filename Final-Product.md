@@ -1,1 +1,0 @@
-A [video](https://www.youtube.com/watch?v=RU76tSxN2o8&feature=youtu.be) of our system running.
