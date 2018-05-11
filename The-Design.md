@@ -1,4 +1,5 @@
 ### Schematic 
+
 <img align="right" src="https://github.com/NicholsKyle/ECE387_Facial_Recognition/blob/master/Media/schematic.png" width="370" height="320" />  
 
 The web scraping code will work with steps 3 and 4. For facial recognition to work, all steps are needed. 
@@ -26,7 +27,7 @@ The web scraping code will work with steps 3 and 4. For facial recognition to wo
 
       * HTML to obtain a profile picture. <img src="https://github.com/NicholsKyle/ECE387_Facial_Recognition/blob/master/Media/Profile_Pic_HTML.png" width="600" height="200" /> 
 
-3. Updating the database
+3. Updating the database of profile pictures/names
    * CronTab was used to run this process every hour. 
    * Three things can happen when updating the database:
       1. There are no new numbers but one or more members have changed their profile picture. The database does not make duplicates, the new profile picture will over write the old one.
@@ -36,6 +37,13 @@ The web scraping code will work with steps 3 and 4. For facial recognition to wo
 
 ### Facial Recognition
 
+1. Globing the folder of images
+   * Takes all of the images stored in the file and creates an array.
+```
+pathArray=glob.glob("/home/xilinx/pynq/knownPeople/*.jpg")
+known_face_names = []
+known_face_encodings = []
+```
 
 
 
