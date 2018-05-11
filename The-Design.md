@@ -6,7 +6,7 @@ The web scraping code will work with steps 3 and 4. For facial recognition to wo
 
 2. Plug in the [monitor](https://github.com/NicholsKyle/ECE387_Facial_Recognition/wiki/Prerequisites#3-computer-monitor). The monitor gets plugged into the USB HOST port using the HDMI to VGA adapter.
 
-3. The computer you're using to upload programs to the board needs to be connected to the board through the ETHERNET port. If you're using a mac you'll need a [ethernet to thunderbolt adapter](https://github.com/NicholsKyle/ECE387_Facial_Recognition/wiki/Prerequisites#2-ethernet-adapter), and if you're using windows you'll need a [ethernet to USB adapter](https://github.com/NicholsKyle/ECE387_Facial_Recognition/wiki/Prerequisites#2-ethernet-adapter). 
+3. The computer you're using to upload programs to the board needs to be connected to the board through the ETHERNET port. If your computer does NOT have an ethernet port you will need one of the following: if you're using a mac you'll need a [ethernet to thunderbolt adapter](https://github.com/NicholsKyle/ECE387_Facial_Recognition/wiki/Prerequisites#2-ethernet-adapter), and if you're using windows you'll need a [ethernet to USB adapter](https://github.com/NicholsKyle/ECE387_Facial_Recognition/wiki/Prerequisites#2-ethernet-adapter). 
 
 4. Plug in the power supply.
 
