@@ -1,1 +1,1 @@
-[BACK TO TOP]()
+[BACK TO HOME](https://github.com/NicholsKyle/ECE387_Facial_Recognition/wiki)
