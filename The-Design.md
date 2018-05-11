@@ -27,8 +27,14 @@ The web scraping code will work with steps 3 and 4. For facial recognition to wo
    * Three things can happen when updating the database:
       1. There are no new numbers but one or more members have changed their profile picture. The database does not make duplicates, the new profile picture will over write the old one.
       2. There is a new member(s), in which case, the new members name and profile is retrieved and saved.  
-      3.
-   * If a member is removed or leaves the Facebook group, their name and picture will remain in our database.
+      3. A member is removed or leaves the Facebook group, as of right now, their name and picture will remain in our database.
 ---
 
 ### Facial Recognition
+
+
+
+
+
+
+
