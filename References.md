@@ -4,7 +4,6 @@
 
 ### Facial Recognition
 * [ageitgey/face_recognition](https://github.com/ageitgey/face_recognition)
-* [Saving files to an alternate directory](https://stackoverflow.com/questions/20338452/saving-files-downloaded-from-urlretrieve-to-another-folder-other)
 * [Glob library](https://pymotw.com/2/glob/)
 
 ### Web Scraping
@@ -14,3 +13,4 @@
 
 ### General
 * [Python language reference](https://docs.python.org/2/reference/index.html)
+* [Saving files to an alternate directory](https://stackoverflow.com/questions/20338452/saving-files-downloaded-from-urlretrieve-to-another-folder-other)
