@@ -1,5 +1,7 @@
 * [Home](https://github.com/NicholsKyle/ECE387_Facial_Recognition/wiki)
 * [Prerequisites](https://github.com/NicholsKyle/ECE387_Facial_Recognition/wiki/Prerequisites)
+   * [Hardware](https://github.com/NicholsKyle/ECE387_Facial_Recognition/wiki/Prerequisites#hardware)
+   * [Software](https://github.com/NicholsKyle/ECE387_Facial_Recognition/wiki/Prerequisites#software)
 * [The Design](https://github.com/NicholsKyle/ECE387_Facial_Recognition/wiki/The-Design)
    * [Schematic](https://github.com/NicholsKyle/ECE387_Facial_Recognition/wiki/The-Design#schematic)
    * [Web Scraping](https://github.com/NicholsKyle/ECE387_Facial_Recognition/wiki/The-Design#web-scraping)
