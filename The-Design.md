@@ -15,14 +15,16 @@ The web scraping code will work with steps 3 and 4. For facial recognition to wo
 ### Web Scraping
 
 1. Making the database
-   * In order to acquire a database of images for the facial recognition to work off of, a web scraping program was written to scrape a private Facebook group.
-
-<img align="right" src="https://github.com/NicholsKyle/ECE387_Facial_Recognition/blob/master/Media/Profile_Name_HTML.png" width="370" height="150" />  
+   * In order to acquire a database of images for the facial recognition to work off of, a web scraping program was written to scrape a private Facebook group. 
 
 2. Scraping Facebook
    * The program must first log into Facebook with the group owners email and password.
    * A Python script takes the URL for each of the members pages of our Facebook group and individually goes into each members page.
    *  From a members page, the program finds and saves the name and profile picture of that member. The retrieved data is then saved to our database of faces, each profile picture is saved with the members name as the file name. 
+
+| Profile Name | Profile Picture |
+|---|---|
+| <img src="https://github.com/NicholsKyle/ECE387_Facial_Recognition/blob/master/Media/Profile_Name_HTML.png" width="370" height="150" />  | <img src="https://github.com/NicholsKyle/ECE387_Facial_Recognition/blob/master/Media/Profile_Pic_HTML.png" width="370" height="150" />  |
 
 3. Updating the database
    * CronTab was used to run this process every hour. 
