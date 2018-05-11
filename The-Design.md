@@ -20,10 +20,27 @@ The web scraping code will work with steps 3 and 4. For facial recognition to wo
 
 2. Scraping Facebook
    * The program must first log into Facebook with the group owners email and password.
+
+```
+   authentication_url = "https://m.facebook.com/login.php"
+   payload = {
+       # Our email and password has been removed for privacy reasons,
+       # enter your Facebook email and password below to run the code
+       'email':"",
+       'pass':""
+   }
+```
    * A Python script takes the URL for each of the members pages of our Facebook group and individually goes into each members page.
+
+```
+   url = "https://mbasic.facebook.com/groups/1753839841341777?view=members&status=100007953333548&stype=igcrs&_rdr"
+   data = requests.get(url, cookies=cj)
+   soup = bs4.BeautifulSoup(data.text, 'html.parser')
+```
+
    *  From a members page, the program finds and saves the name and profile picture of that member. The retrieved data is then saved to our database of faces, each profile picture is saved with the members name as the file name. 
 
-      * HTML to obtaining a profile name. <img src="https://github.com/NicholsKyle/ECE387_Facial_Recognition/blob/master/Media/Profile_Name_HTML.png" width="600" height="200" /> 
+      * HTML to obtaining a profile name. <img src="https://github.com/NicholsKyle/ECE387_Facial_Recognition/blob/master/Media/Profile_Name_HTML.png" width="600" height="200" />   
 
       * HTML to obtain a profile picture. <img src="https://github.com/NicholsKyle/ECE387_Facial_Recognition/blob/master/Media/Profile_Pic_HTML.png" width="600" height="200" /> 
 
