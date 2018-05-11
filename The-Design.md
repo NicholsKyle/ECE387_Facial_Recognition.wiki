@@ -17,7 +17,7 @@ The web scraping code will work with steps 3 and 4. For facial recognition to wo
 1. Making the database
    * In order to acquire a database of images for the facial recognition to work off of, a web scraping program was written to scrape a private Facebook group.
 
-<img align="right" src="https://github.com/NicholsKyle/ECE387_Facial_Recognition/blob/master/Media/Profile_Name_HTML.png" width="370" height="200" />  
+<img align="right" src="https://github.com/NicholsKyle/ECE387_Facial_Recognition/blob/master/Media/Profile_Name_HTML.png" width="370" height="150" />  
 
 2. Scraping Facebook
    * The program must first log into Facebook with the group owners email and password.
