@@ -6,4 +6,12 @@
 ---
 
 ### Facial Recognition
-*
+
+* Solved
+   * Automating the comparison part of the program. At first we had an image path and a name hard coded into the script to compare to the video feed. We automated this by using the Glob API which took a while to figure out how to use.
+
+* Unsolved
+   * Output lag from the PYNQ to the monitor. Processing and comparing the still image to the saved images takes time which creates lag when we output the video feed. We tried to fix this by processing less frames and by batching frames. Neither option made any difference in the lag.
+
+
+
