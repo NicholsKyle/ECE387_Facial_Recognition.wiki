@@ -9,6 +9,7 @@
 ### Web Scraping
 * [Installing Beautiful Soup](https://www.crummy.com/software/BeautifulSoup/bs4/doc/)
 * [Using Beautiful Soup](http://mycodingzone.net/videos/hindi/web-scraping-hindi-6)
+* [Another Beautiful Soup example](http://web.stanford.edu/~zlotnick/TextAsData/Web_Scraping_with_Beautiful_Soup.html)
 * [Crontab](http://www.adminschoice.com/crontab-quick-reference)
 
 ### General
