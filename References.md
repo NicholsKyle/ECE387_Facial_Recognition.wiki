@@ -8,8 +8,8 @@
 * [Glob library](https://pymotw.com/2/glob/)
 
 ### Web Scraping
-* [Web scraping](http://mycodingzone.net/videos/hindi/web-scraping-hindi-6)
-* [Beautiful Soup](https://www.crummy.com/software/BeautifulSoup/bs4/doc/)
+* [Installing Beautiful Soup](https://www.crummy.com/software/BeautifulSoup/bs4/doc/)
+* [Using Beautiful Soup](http://mycodingzone.net/videos/hindi/web-scraping-hindi-6)
 * [Crontab](http://www.adminschoice.com/crontab-quick-reference)
 
 ### General
