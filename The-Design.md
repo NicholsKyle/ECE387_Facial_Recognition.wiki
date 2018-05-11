@@ -70,7 +70,8 @@ The web scraping code will work with steps 3 and 4. For facial recognition to wo
 ``` 
 
 3. Displaying the results to the monitor
-   * 
+   * Resize the box that will be displayed around the persons face.
+   * Draw the name label under the box that reads either "Unknown" or the persons name.
 
 ```        
         for (top, right, bottom, left), name in zip(face_locations, face_names):
@@ -89,5 +90,8 @@ The web scraping code will work with steps 3 and 4. For facial recognition to wo
             cv2.putText(frame, name, (left, bottom - 10), font, 1.0, (255, 255, 255), 1)
 ```
 
+4. Stopping the program
+   * Always end the program by pushing the number 0 button. Doing this will always ensure that the system will shut down properly by releasing any variables/ outputs.
+ 
 
 
