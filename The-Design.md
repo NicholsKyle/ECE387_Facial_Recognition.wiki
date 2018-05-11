@@ -40,14 +40,15 @@ The web scraping code will work with steps 3 and 4. For facial recognition to wo
 1. Globing the folder of images
    * Takes all of the images stored in the file and creates an array.
 ```
-pathArray=glob.glob("/home/xilinx/pynq/knownPeople/*.jpg")
-known_face_names = []
-known_face_encodings = []
+       pathArray=glob.glob("/home/xilinx/pynq/knownPeople/*.jpg")
+       known_face_names = []
+       known_face_encodings = []
 ```
 
 2. Reading in the webcam feed and comparing that data to the stored images
    * The facial recognition library does a lot of the work for us in this step.
-   * 
+   * face_locations is used to display the box around a persons face and face_encodings is used save a still image of the video feed. Then using the facial recognition library the face_encoding is compared to the known_face_encodings.
+
 ```
         # Find all the faces and face encodings in the current frame of video
         face_locations = face_recognition.face_locations(rgb_small_frame)
