@@ -24,7 +24,7 @@ The web scraping code will work with steps 3 and 4. For facial recognition to wo
 
 | Profile Name | Profile Picture |
 |---|---|
-| <img src="https://github.com/NicholsKyle/ECE387_Facial_Recognition/blob/master/Media/Profile_Name_HTML.png" width="370" height="150" />  | <img src="https://github.com/NicholsKyle/ECE387_Facial_Recognition/blob/master/Media/Profile_Pic_HTML.png" width="370" height="150" />  |
+| <img src="https://github.com/NicholsKyle/ECE387_Facial_Recognition/blob/master/Media/Profile_Name_HTML.png" width="4000" height="150" />  | <img src="https://github.com/NicholsKyle/ECE387_Facial_Recognition/blob/master/Media/Profile_Pic_HTML.png" width="400" height="150" />  |
 
 3. Updating the database
    * CronTab was used to run this process every hour. 
