@@ -4,6 +4,7 @@
 
 ### Facial Recognition
 * [ageitgey/face_recognition](https://github.com/ageitgey/face_recognition)
+* [Video using the Base Overlay](https://pynq.readthedocs.io/en/v1.3/9b_base_overlay_video.html)
 * [Glob library](https://pymotw.com/2/glob/)
 
 ### Web Scraping
