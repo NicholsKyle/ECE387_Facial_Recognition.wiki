@@ -10,7 +10,7 @@
 
 ### Kyle Nichols
    * Worked with Jake on the facial recognition side os this project. Specifically, we figured out how to use and implement the glob API, which reads in the pictures saved from the web scrapping. Additionally, we tried to solve the PYNQ to monitor lag issue, but was unsuccessful.     
-   * Designed the Wiki and README
+   * Designed and completed the Wiki and README.
 
 ---
 
