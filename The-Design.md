@@ -108,7 +108,7 @@ The web scraping code will work with steps 3 and 4. For facial recognition to wo
 ```
 
 4. Stopping the program
-   * Always end the program by pushing the number 0 button. Doing this will always ensure that the system will shut down properly by releasing any variables/ outputs.
+   * Always end the program by pushing the number 0 button. Doing this will always ensure that the system will shut down properly by releasing the variables/ outputs correctly.
  
 
 
