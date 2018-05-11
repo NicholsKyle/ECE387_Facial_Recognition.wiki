@@ -14,4 +14,7 @@
 ---
 
 ### Nicky Nocerino
-   *
+   * Webscraping of FaceBook with Beautiful Soup 4
+   * managed scraped data to make it usable by Facial Recognition Program
+   * Optimized run times to run on PYNQ board
+
