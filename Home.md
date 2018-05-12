@@ -1,5 +1,5 @@
 Welcome to the ECE387_Facial_Recognition wiki!    
-See the [REAMME](https://github.com/NicholsKyle/ECE387_Facial_Recognition) to learn how to get started on this project.
+See the [README](https://github.com/NicholsKyle/ECE387_Facial_Recognition) to learn how to get started on this project.
 
 ---
 
