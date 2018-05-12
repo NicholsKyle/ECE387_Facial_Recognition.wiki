@@ -4,4 +4,4 @@
 ---
 
 ### Facial Recognition
-   * Interfaced a webcam with the PYNQ in order to take in a video feed, and were able to implement the Facial Recognition library to 
+   * Interfaced a webcam with the PYNQ in order to take in a video feed, and were able to implement the Facial Recognition library to identify faces in real time and compare those faces found with the images that were obtained in the web scrapping. The results are then displayed on the VGA monitor, which we interfaced with the PYNQ, in real time as well. 
